@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fundación Florecer</title>
+  <meta name="description" content="Fundación Florecer - Apoyo integral a niños y niñas en situación de vulnerabilidad.">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --verde:#7BC8A4;
+      --amarillo:#FFD166;
+      --azul:#A3C4F3;
+      --blanco:#ffffff;
+      --gris:#f5f5f5;
+      --oscuro:#222;
+    }
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins', sans-serif;
+    }
+
+    body{
+      background:var(--blanco);
+      color:var(--oscuro);
+      line-height:1.6;
+    }
+
+    header{
+      background:var(--verde);
+      padding:20px 60px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      position:sticky;
+      top:0;
+      z-index:1000;
+    }
+
+    header h1{
+      color:var(--blanco);
+    }
+
+    nav a{
+      color:var(--blanco);
+      margin-left:20px;
+      text-decoration:none;
+      font-weight:500;
+    }
+
+    nav a:hover{
+      text-decoration:underline;
+    }
+
+    /* HERO */
+    .hero{
+      background:linear-gradient(rgba(0,0,0,.4),rgba(0,0,0,.4)),
+      url('https://images.unsplash.com/photo-1509099836639-18ba02c1f08e');
+      background-size:cover;
+      background-position:center;
+      height:90vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      color:var(--blanco);
+      padding:20px;
+    }
+
+    .hero h2{
+      font-size:3rem;
+      margin-bottom:20px;
+    }
+
+    .hero p{
+      font-size:1.2rem;
+      margin-bottom:30px;
+    }
+
+    .btn{
+      background:var(--amarillo);
+      color:#000;
+      padding:12px 25px;
+      border:none;
+      border-radius:25px;
+      text-decoration:none;
+      font-weight:600;
+      margin:5px;
+      display:inline-block;
+      transition:.3s;
+    }
+
+    .btn:hover{
+      background:#ffbe33;
+      transform:scale(1.05);
+    }
+
+    /* SECCIONES */
+    section{
+      padding:80px 10%;
+    }
+
+    .section-title{
+      text-align:center;
+      margin-bottom:50px;
+    }
+
+    .section-title h2{
+      font-size:2.3rem;
+      color:var(--verde);
+    }
+
+    /* SOBRE NOSOTROS */
+    .about{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+      gap:40px;
+      align-items:center;
+    }
+
+    .about img{
+      width:100%;
+      border-radius:20px;
+    }
+
+    /* MISION */
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;
+    }
+
+    .card{
+      background:var(--gris);
+      padding:30px;
+      border-radius:20px;
+      text-align:center;
+      box-shadow:0 5px 15px rgba(0,0,0,.1);
+      transition:.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+    }
+
+    /* AYUDAR */
+    .help{
+      background:var(--azul);
+      text-align:center;
+    }
+
+    .help p{
+      max-width:700px;
+      margin:20px auto;
+    }
+
+    /* GALERIA */
+    .gallery{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:15px;
+    }
+
+    .gallery img{
+      width:100%;
+      height:250px;
+      object-fit:cover;
+      border-radius:15px;
+    }
+
+    /* CONTACTO */
+    form{
+      max-width:600px;
+      margin:auto;
+    }
+
+    form input, form textarea{
+      width:100%;
+      padding:12px;
+      margin:10px 0;
+      border-radius:10px;
+      border:1px solid #ccc;
+    }
+
+    form button{
+      width:100%;
+    }
+
+    /* FOOTER */
+    footer{
+      background:#1e1e1e;
+      color:var(--blanco);
+      text-align:center;
+      padding:25px;
+    }
+
+    /* RESPONSIVE */
+    @media(max-width:768px){
+      header{
+        flex-direction:column;
+      }
+
+      .hero h2{
+        font-size:2.2rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Fundación Florecer</h1>
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#nosotros">Nosotros</a>
+    <a href="#mision">Misión</a>
+    <a href="#programas">Programas</a>
+    <a href="#ayudar">Ayudar</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div>
+    <h2>Juntos florecemos hacia un futuro mejor</h2>
+    <p>Protegemos, acompañamos y transformamos la vida de niños vulnerables</p>
+    <a href="#ayudar" class="btn">Donar</a>
+    <a href="#contacto" class="btn">Voluntariado</a>
+  </div>
+</section>
+
+<!-- NOSOTROS -->
+<section id="nosotros">
+  <div class="section-title">
+    <h2>Quiénes Somos</h2>
+  </div>
+
+  <div class="about">
+    <div>
+      <p>
+        La Fundación Florecer es una organización sin ánimo de lucro liderada por
+        Cindy Paola Lozada Marín, fisioterapeuta con especialidad en USI, enfocada
+        en la protección y desarrollo integral de niños y niñas en situación de vulnerabilidad.
+      </p>
+      <br>
+      <p>
+        Trabajamos con amor, compromiso y profesionalismo para brindar entornos
+        seguros, educación y acompañamiento emocional.
+      </p>
+    </div>
+
+    <img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e" alt="Niños felices">
+  </div>
+</section>
+
+<!-- MISION VISION -->
+<section id="mision">
+  <div class="section-title">
+    <h2>Misión, Visión y Valores</h2>
+  </div>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Misión</h3>
+      <p>Brindar acompañamiento integral, psicológico y educativo a niños vulnerables.</p>
+    </div>
+
+    <div class="card">
+      <h3>Visión</h3>
+      <p>Ser referente nacional en protección y desarrollo infantil.</p>
+    </div>
+
+    <div class="card">
+      <h3>Valores</h3>
+      <p>Amor, respeto, inclusión, transparencia y compromiso social.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PROGRAMAS -->
+<section id="programas">
+  <div class="section-title">
+    <h2>Nuestros Programas</h2>
+  </div>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Acompañamiento Psicológico</h3>
+      <p>Atención especializada para el bienestar emocional.</p>
+    </div>
+
+    <div class="card">
+      <h3>Educación y Cultura</h3>
+      <p>Refuerzo escolar, arte y recreación.</p>
+    </div>
+
+    <div class="card">
+      <h3>Fortalecimiento Familiar</h3>
+      <p>Orientación y apoyo a familias.</p>
+    </div>
+  </div>
+</section>
+
+<!-- AYUDAR -->
+<section class="help" id="ayudar">
+  <div class="section-title">
+    <h2>Cómo Ayudar</h2>
+  </div>
+
+  <p>
+    Con tu apoyo podemos seguir transformando vidas. Cada aporte cuenta.
+  </p>
+
+  <a href="#" class="btn">Donar Ahora</a>
+  <a href="#contacto" class="btn">Ser Voluntario</a>
+</section>
+
+<!-- GALERIA -->
+<section>
+  <div class="section-title">
+    <h2>Galería</h2>
+  </div>
+
+  <div class="gallery">
+    <img src="https://images.unsplash.com/photo-1504151932400-72d4384f04b3">
+    <img src="https://images.unsplash.com/photo-1491438590914-bc09fcaaf77a">
+    <img src="https://images.unsplash.com/photo-1502784444187-359ac186c5bb">
+    <img src="https://images.unsplash.com/photo-1503457574465-4f6e6f6b7f10">
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto">
+  <div class="section-title">
+    <h2>Contacto</h2>
+  </div>
+
+  <form>
+    <input type="text" placeholder="Nombre" required>
+    <input type="email" placeholder="Correo" required>
+    <input type="tel" placeholder="Teléfono">
+    <textarea rows="5" placeholder="Mensaje" required></textarea>
+    <button type="submit" class="btn">Enviar Mensaje</button>
+  </form>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 Fundación Florecer | Todos los derechos reservados</p>
+  <p>Instagram: @fundacionflorecercol</p>
+</footer>
+
+</body>
+</html>
